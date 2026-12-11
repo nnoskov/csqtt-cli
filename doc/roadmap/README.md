@@ -6,7 +6,7 @@ Development roadmaps of this project. Each map is a tree of stages and tasks in
 
 | Slug | Status | What it is |
 |---|---|---|
-| [csqtt-cli](csqtt-cli/plan.md) | in-progress | The main roadmap remains active; v0.8.0 stays on core 2.5.0, the csqttr 2.5.3 assessment recommends deferring migration, and the tunnel-bypass routing follow-ups are done. |
+| [csqtt-cli](csqtt-cli/plan.md) | in-progress | Prepare v0.8.1 from main with the routing fixes and Windows VK login fix (issue #1); the core migration remains deferred. |
 
 Layout: `plan.md` is the node itself; child nodes are nested directories with their
 own `plan.md`, ordered by numeric prefixes. `journal.md` holds the working log and
